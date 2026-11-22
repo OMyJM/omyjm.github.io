@@ -1,0 +1,9 @@
+# Material interno: no se publica
+_rescate_web_pepe/
+_fuente/
+LEEME.txt
+*.zip
+.claude/
+__pycache__/
+Thumbs.db
+desktop.ini

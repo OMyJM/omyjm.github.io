@@ -1,0 +1,42 @@
+# OM&JM Estructuras
+
+> Ingeniería de estructuras en Madrid para la industria y la edificación: cálculo, comprobación, refuerzo y firma de estructuras de hormigón armado y acero. Trabajamos en toda España. Presupuesto personalizado, gratuito y confidencial.
+
+Somos dos ingenieros de estructuras formados en la Universidad Politécnica de Madrid. Hacemos entreplantas y bancadas de maquinaria en naves, refuerzo de estructuras existentes, proyecto de estructura de edificios, cimentaciones, rehabilitación, patología, vibraciones y comprobación sísmica. Entregamos memoria de cálculo y planos 2D en DWG y PDF, firmados por ingeniero colegiado. También publicamos herramientas de cálculo y fichas técnicas gratuitas para profesionales y estudiantes.
+
+Contacto: ingenieria@omjm.es · +34 683 231 995 · Atención por las mañanas, de 9:00 a 14:00.
+
+## Servicios
+
+- [Cálculo de estructuras industriales: naves, entreplantas y maquinaria](https://www.omjm.es/industria.html): Ingeniería de estructuras para la industria: entreplantas en naves, bancadas de maquinaria, refuerzo de naves, cimentaciones de máquina, vibraciones y sismo.
+- [Cálculo de estructuras de edificios: obra nueva y rehabilitación](https://www.omjm.es/edificacion.html): Cálculo de estructuras de hormigón armado y acero para arquitectos y promotoras: cimentaciones, optimización de cuantías, rehabilitación, recalces y patología.
+- [Cómo trabajamos: presupuesto gratuito y cálculo de estructuras optimizado](https://www.omjm.es/como-trabajamos.html): Cómo trabajamos: presupuesto personalizado, consulta gratuita y confidencial, cálculo de última generación con material optimizado y planos 2D listos para obra.
+- [Casos de estudio: refuerzo, rehabilitación y estructuras industriales](https://www.omjm.es/casos.html): Casos reales de cálculo y refuerzo de estructuras: aparcamiento tras un colapso, rehabilitación de un edificio de 1862, entreplanta en nave y bancada de maquinaria.
+- [Nosotros: ingenieros de estructuras en Madrid](https://www.omjm.es/nosotros.html): OM&JM Estructuras: Óscar Miguel y José María, ingenieros de estructuras formados en la UPM, con experiencia en edificación, rehabilitación, industria y dinámica de estructuras.
+- [Contacto y presupuesto de cálculo de estructuras](https://www.omjm.es/contacto.html): Pide presupuesto para el cálculo de tu estructura: gratuito, personalizado y confidencial. Escríbenos por correo, por teléfono o por WhatsApp.
+
+## Herramientas de cálculo gratuitas
+
+- [Prontuario de perfiles IPE, HEA y HEB online con buscador](https://www.omjm.es/herramienta-prontuario-perfiles.html): Prontuario online de perfiles IPE, HEA y HEB: dimensiones, área, peso, inercias, módulos resistentes y radios de giro. Busca el perfil más ligero por W e I mínimos.
+- [Calculadora de vigas online: reacciones, cortantes, momentos y flechas](https://www.omjm.es/herramienta-vigas.html): Calcula gratis vigas biapoyadas, biempotradas, empotradas-apoyadas y en voladizo con cualquier carga: reacciones, diagramas de cortantes y momentos, deformada y flecha.
+
+## Fichas técnicas
+
+- [Durabilidad del hormigón: clases de exposición y recubrimientos](https://www.omjm.es/ficha-durabilidad-hormigon.html): Por qué se corroen las armaduras, qué son las clases de exposición XC, XD y XS y cómo se fija el recubrimiento mínimo del hormigón armado, explicado de forma sencilla.
+- [Combinaciones de acciones del CTE: ELU y ELS con ejemplo](https://www.omjm.es/ficha-combinaciones-acciones.html): Cómo se combinan las acciones según el CTE DB SE: coeficientes parciales de seguridad, coeficientes de simultaneidad ψ, combinaciones en ELU y ELS y un ejemplo resuelto.
+- [Sobrecargas de uso del CTE: tabla 3.1 del DB SE-AE explicada](https://www.omjm.es/ficha-sobrecargas-uso.html): Tabla de sobrecargas de uso del CTE DB SE-AE por categorías (viviendas, oficinas, comercios, aparcamientos, cubiertas), cargas concentradas, balcones, escaleras y barandillas.
+- [Límites de flecha y desplome del CTE: L/300, L/400 y L/500](https://www.omjm.es/ficha-limites-flecha.html): Qué límites de flecha y desplome fija el CTE DB SE, por qué hay tres criterios (integridad, confort y apariencia) y qué flecha se compara con cada uno.
+- [Resistencia al fuego de estructuras (CTE DB SI): R 60, R 90 y R 120](https://www.omjm.es/ficha-resistencia-fuego.html): Qué es la resistencia al fuego de una estructura, qué exige el CTE DB SI según el uso y la altura del edificio, y cómo se consigue en hormigón armado y en acero.
+- [Qué significa HA-30/B/20/XC2: designación de hormigones y aceros](https://www.omjm.es/ficha-designacion-materiales.html): Cómo se designan los hormigones (HA-30/B/20/XC2), las armaduras (B 500 S, B 500 SD) y los aceros estructurales (S275JR, S355J2) según el Código Estructural, con sus propiedades de cálculo.
+- [Clases de sección en acero (1, 2, 3 y 4): cómo clasificar un perfil](https://www.omjm.es/ficha-clasificacion-secciones.html): Qué son las clases de sección de los perfiles de acero, cómo se clasifican según la esbeltez de sus chapas (límites c/t) y qué módulo resistente se usa en cada clase, con un ejemplo.
+- [¿Hay que calcular a sismo? Cuándo es obligatoria la NCSE-02](https://www.omjm.es/ficha-norma-sismica.html): Cuándo es obligatorio considerar la acción sísmica según la norma sismorresistente NCSE-02: importancia de la construcción, aceleración sísmica básica, coeficiente de terreno y ductilidad.
+- [¿Aguanta mi forjado una máquina pesada? Cómo se comprueba](https://www.omjm.es/ficha-maquina-planta-alta.html): Cuándo hay que justificar una máquina pesada en una planta alta, qué se comprueba en el forjado, las vigas y la cimentación y qué soluciones existen.
+- [Entreplanta en una nave industrial: qué se comprueba y qué hace falta](https://www.omjm.es/ficha-entreplanta-nave.html): Qué hay que comprobar para hacer una entreplanta en una nave industrial, qué datos necesita el ingeniero de estructuras y qué soluciones pueden salir.
+- [Informe de estructura: qué es, cuándo te lo piden y qué incluye](https://www.omjm.es/ficha-informe-estructura.html): Qué es un informe de estructura firmado por un técnico, cuándo te lo piden (licencias, ITE, grietas, cambios de uso) y qué documentación aportar.
+
+## Casos
+
+- [Caso: aparcamiento rediseñado tras el colapso de placas alveolares](https://www.omjm.es/caso-aparcamiento.html): Rediseño estructural de un aparcamiento semienterrado tras el colapso del forjado prefabricado: forjado reticular in situ y armaduras de punzonamiento tipo Peikko PSB.
+- [Caso: bancada metálica para una máquina de 2,7 t en planta primera](https://www.omjm.es/caso-bancada.html): Bancada metálica de reparto para instalar una máquina de 2,7 t en la planta primera de un edificio existente, descargando en las vigas sin cargar el forjado.
+- [Caso: comprobación y refuerzo de una entreplanta metálica en nave](https://www.omjm.es/caso-entreplanta.html): Comprobación de la estructura metálica de una entreplanta en una nave industrial para uso de oficinas y refuerzo del sistema secundario, según CTE y Código Estructural.
+- [Caso: rehabilitación estructural de un edificio de 1862 en Madrid](https://www.omjm.es/caso-rehabilitacion.html): Rehabilitación estructural de un edificio residencial de entramado de madera de 1862 en el centro de Madrid: micropilotes, refuerzo de entramados y pilares de fundición, y forjados mixtos.
