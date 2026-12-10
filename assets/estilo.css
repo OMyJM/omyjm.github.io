@@ -235,7 +235,7 @@ footer.inf{background:var(--azul-osc);color:#AEB7C1;padding:64px 0 28px;font-siz
 footer.inf .caja.cols{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:36px}
 footer.inf img{height:48px;width:auto;margin-bottom:14px}
 footer.inf a{color:#fff;text-decoration:none}footer.inf a:hover{color:var(--cobre-claro)}
-footer.inf h3{color:#fff;font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:12px}
+footer.inf h2{color:#fff;font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:12px}
 footer.inf ul{list-style:none;padding:0;margin:0}footer.inf li{margin:6px 0}
 footer.inf .lema-pie{color:var(--cobre-claro);font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:700}
 footer.inf .pie{border-top:1px solid rgba(255,255,255,.1);margin-top:40px;padding-top:18px;font-size:13px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
@@ -289,13 +289,14 @@ a.doc:hover{box-shadow:0 10px 30px rgba(19,30,41,.12);color:inherit}
 .nw{white-space:nowrap}
 .dos-listas{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:0 0 1.6em}
 .dos-listas>div{border:1px solid var(--gris-claro);border-top:3px solid var(--azul);padding:16px 20px 6px;background:#fff}
-.dos-listas h4{font-size:16px;margin:0 0 8px}
+.dos-listas h3{font-size:16px;margin:0 0 8px}
 .dos-listas ol{list-style:lower-alpha;padding-left:22px;margin:0 0 10px}
 .dos-listas li{margin-bottom:6px;font-size:16px}
 .esquema{margin:0 0 1.8em;background:#fff;border:1px solid var(--gris-claro);padding:14px}
 .esquema svg{width:100%;height:auto;display:block}
 .esquema figcaption{margin-top:10px}
 nav#nav a{white-space:nowrap}
+nav#nav li.solo-movil{display:none}
 @media(max-width:1240px){
  nav#nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--gris-claro);padding:10px 20px 20px}
  nav#nav.abierto{display:block}
@@ -305,6 +306,7 @@ nav#nav a{white-space:nowrap}
 }
 @media(max-width:980px){
  header.sup .btn{display:none}
+ nav#nav li.solo-movil{display:block}
  .r3,.r4,.cifras{grid-template-columns:1fr 1fr}
  .cifras div:nth-child(3){border-left:0}
  .cifras div:nth-child(n+3){border-top:1px solid var(--gris-claro)}
@@ -350,9 +352,9 @@ nav#nav a{white-space:nowrap}
  .tabla.et tbody th{flex:1 1 100%;width:auto;padding:0;border:0;background:none;color:var(--azul)}
  .tabla.et td{width:auto;padding:0;border:0;font-weight:700}
  .tabla.et td::before{content:attr(data-et);display:block;font-size:11.5px;letter-spacing:.04em;color:#6B7785;font-weight:500}
- .tabla.dos,.tabla.dos thead,.tabla.dos tbody,.tabla.dos tr,.tabla.dos tbody th,.tabla.dos td{display:block;width:auto}
- .tabla.dos thead{display:none}
- .tabla.dos tbody tr{padding:10px 8px;border-bottom:1px solid var(--gris-claro)}
- .tabla.dos tbody th,.tabla.dos td{padding:0;border:0;background:none}.tabla.dos tbody th{margin-bottom:3px;color:var(--azul)}
+ .tabla.dupla,.tabla.dupla thead,.tabla.dupla tbody,.tabla.dupla tr,.tabla.dupla tbody th,.tabla.dupla td{display:block;width:auto}
+ .tabla.dupla thead{display:none}
+ .tabla.dupla tbody tr{padding:10px 8px;border-bottom:1px solid var(--gris-claro)}
+ .tabla.dupla tbody th,.tabla.dupla td{padding:0;border:0;background:none}.tabla.dupla tbody th{margin-bottom:3px;color:var(--azul)}
 }
 @media print{header.sup,footer.inf,.banda,.menu-btn{display:none}.heroe{color:#000;background:none!important}.heroe:before{display:none}.heroe h1,.heroe .sub{color:#000}}

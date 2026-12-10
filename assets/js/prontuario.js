@@ -25,7 +25,7 @@
     if (hayReq) filas.forEach(function (p) { if (!ligero || p.P < ligero.P) ligero = p; });
     if (!hayReq) resumen.innerHTML = '';
     else if (ligero) resumen.innerHTML = 'Perfil más ligero que cumple' + (serieSel.value !== 'TODAS' ? ' en la serie ' + serieSel.value : '') + ': <strong>' + ligero.nombre + '</strong> (' + f(ligero.P, 1) + ' kg/m · ' +
-      (eje.value === 'Wply' ? 'W<sub>pl,y</sub>' : 'W<sub>el,y</sub>') + ' = ' + f(W(ligero), 0) + ' cm³ · I<sub>y</sub> = ' + f(ligero.Iy, 0) + ' cm⁴). <a href="#" id="pr-ver">Ver su ficha</a>';
+      (eje.value === 'Wply' ? 'W<sub>pl,y</sub>' : 'W<sub>el,y</sub>') + ' = ' + f(W(ligero), 0) + ' cm³ · I<sub>y</sub> = ' + f(ligero.Iy, 0) + ' cm⁴). <a href="#" id="pr-ver">Ver su ficha</a><br><span class="nota">Es el perfil más ligero que cumple los criterios de flexión y flecha introducidos, no necesariamente el óptimo para el conjunto de la estructura. No comprueba pandeo lateral, pandeo, interacción con axil y cortante, torsión, uniones ni las condiciones reales de apoyo.</span>';
     else resumen.innerHTML = '<strong>Ningún perfil de la serie cumple.</strong> Prueba con otra serie o con TODAS.';
     var ver = $('pr-ver'); if (ver) ver.addEventListener('click', function (e) { e.preventDefault(); pintaFicha(ligero); ficha.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); });
     var h = '<table class="tabla-datos"><thead><tr><th>Perfil</th><th>h</th><th>b</th><th>tw</th><th>tf</th><th>r</th>' +

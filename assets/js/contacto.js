@@ -28,7 +28,7 @@
     if (!form.checkValidity()) { form.reportValidity(); return; }
     if (endpoint) {
       var boton = form.querySelector('button[type=submit]');
-      boton.disabled = true; boton.textContent = 'Enviando…';
+      var textoBoton = boton.textContent; boton.disabled = true; boton.textContent = 'Enviando…';
       fetch(endpoint, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
         .then(function (r) { if (!r.ok) throw new Error(r.status); })
         .then(function () {
@@ -36,7 +36,7 @@
           res.innerHTML = '<div class="form-ok"><strong>Consulta enviada.</strong> Gracias: te responderemos en breve. Si quieres enviarnos planos o fotos, escríbenos a <a href="mailto:' + email + '">' + email + '</a>.</div>';
         })
         .catch(function () { copiable('<strong>No se ha podido enviar el formulario.</strong> Copia el mensaje y envíalo a ' + email + ':'); })
-        .then(function () { boton.disabled = false; boton.textContent = 'Enviar consulta'; });
+        .then(function () { boton.disabled = false; boton.textContent = textoBoton; });
       return;
     }
     var asunto = 'Consulta desde la web: ' + v('t');

@@ -265,7 +265,8 @@
       (isFinite(sigma) && W > 0 ? '<div><dt>Tensión máxima σ = M/W<sub>el</sub></dt><dd>' + f(sigma, 0) + ' N/mm²</dd></div>' +
         '<div class="' + (sigma <= 275 / 1.05 ? 'ok' : 'no') + '"><dt>Aprovechamiento elástico S275</dt><dd>' + f(sigma / (275 / 1.05) * 100, 0) + ' %</dd></div>' +
         '<div class="' + (sigma <= 355 / 1.05 ? 'ok' : 'no') + '"><dt>Aprovechamiento elástico S355</dt><dd>' + f(sigma / (355 / 1.05) * 100, 0) + ' %</dd></div>' : '') +
-      '</dl>' + (pp > 0 ? '<p class="nota">Incluye el peso propio del perfil: ' + f(pp, 2) + ' kN/m.</p>' : '');
+      '</dl>' + (pp > 0 ? '<p class="nota">Incluye el peso propio del perfil: ' + f(pp, 2) + ' kN/m.</p>' : '') +
+      '<p class="nota">La tensión es una comprobación elemental de flexión (M/W<sub>el</sub> frente a f<sub>y</sub>/γ<sub>M0</sub>), no una verificación completa según el Código Estructural: no incluye pandeo lateral, abolladura, interacción con el cortante ni uniones.</p>';
     $('vg-res').innerHTML = h;
   }
 
